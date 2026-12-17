@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:layout_width="fill_parent" android:layout_height="wrap_content" android:background="@color/v2_paper" android:fillViewport="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:paddingTop="6.0dip" android:paddingBottom="28.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="16.0dip" android:paddingEnd="16.0dip">
+
+        <LinearLayout android:orientation="horizontal" android:gravity="center_vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="22.0sp" android:textStyle="bold" android:textColor="@color/v2_ink" android:paddingBottom="2.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:text="设置" />
+            <TextView android:textSize="13.0sp" android:textStyle="bold" android:textColor="@color/v2_coral" android:id="@+id/settingsClose" android:paddingStart="12.0dip" android:paddingTop="8.0dip" android:paddingEnd="4.0dip" android:paddingBottom="8.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="关闭" />
+        </LinearLayout>
+
+        <com.google.android.material.card.MaterialCardView android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" app:cardBackgroundColor="@color/v2_teal_container" app:cardCornerRadius="20.0dip" app:cardElevation="0.0dip" app:strokeColor="@color/v2_line" app:strokeWidth="1.0dip">
+            <LinearLayout android:orientation="vertical" android:padding="14.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="horizontal" android:gravity="center_vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <View android:background="@color/v2_teal" android:layout_width="4.0dip" android:layout_height="18.0dip" />
+                    <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/v2_ink" android:layout_marginStart="8.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="排版" />
+                </LinearLayout>
+                <com.google.android.material.switchmaterial.SwitchMaterial android:id="@id/modeSwitch" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:textColor="@color/v2_ink" android:text="上下滚动（竖屏看书）" />
+                <LinearLayout android:orientation="horizontal" android:gravity="center_vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip">
+                    <TextView android:textStyle="bold" android:textColor="@color/v2_ink" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/font_size" />
+                    <TextView android:textColor="@color/v2_ink2" android:gravity="end" android:id="@id/fontVal" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="19sp" android:layout_weight="1.0" />
+                </LinearLayout>
+                <SeekBar android:id="@id/fontSeek" android:layout_width="fill_parent" android:layout_height="wrap_content" android:max="17" android:progressTint="@color/v2_ink" android:thumbTint="@color/v2_ink" android:progressBackgroundTint="@color/v2_line" />
+                <LinearLayout android:orientation="horizontal" android:gravity="center_vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip">
+                    <TextView android:textStyle="bold" android:textColor="@color/v2_ink" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/line_spacing" />
+                    <TextView android:textColor="@color/v2_ink2" android:gravity="end" android:id="@id/lineVal" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="1.85 倍" android:layout_weight="1.0" />
+                </LinearLayout>
+                <SeekBar android:id="@id/lineSeek" android:layout_width="fill_parent" android:layout_height="wrap_content" android:max="22" android:progressTint="@color/v2_ink" android:thumbTint="@color/v2_ink" android:progressBackgroundTint="@color/v2_line" />
+                <LinearLayout android:orientation="horizontal" android:gravity="center_vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip">
+                    <TextView android:textStyle="bold" android:textColor="@color/v2_ink" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/margin" />
+                    <TextView android:textColor="@color/v2_ink2" android:gravity="end" android:id="@id/marginVal" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="18dp" android:layout_weight="1.0" />
+                </LinearLayout>
+                <SeekBar android:id="@id/marginSeek" android:layout_width="fill_parent" android:layout_height="wrap_content" android:max="32" android:progressTint="@color/v2_ink" android:thumbTint="@color/v2_ink" android:progressBackgroundTint="@color/v2_line" />
+                <LinearLayout android:orientation="horizontal" android:gravity="center_vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip">
+                    <TextView android:textStyle="bold" android:textColor="@color/v2_ink" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="上边距" />
+                    <TextView android:textColor="@color/v2_ink2" android:gravity="end" android:id="@id/marginTopVal" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="18dp" android:layout_weight="1.0" />
+                </LinearLayout>
+                <SeekBar android:id="@id/marginTopSeek" android:layout_width="fill_parent" android:layout_height="wrap_content" android:max="80" android:progressTint="@color/v2_ink" android:thumbTint="@color/v2_ink" android:progressBackgroundTint="@color/v2_line" />
+                <LinearLayout android:orientation="horizontal" android:gravity="center_vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip">
+                    <TextView android:textStyle="bold" android:textColor="@color/v2_ink" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="下边距" />
+                    <TextView android:textColor="@color/v2_ink2" android:gravity="end" android:id="@id/marginBottomVal" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="18dp" android:layout_weight="1.0" />
+                </LinearLayout>
+                <SeekBar android:id="@id/marginBottomSeek" android:layout_width="fill_parent" android:layout_height="wrap_content" android:max="80" android:progressTint="@color/v2_ink" android:thumbTint="@color/v2_ink" android:progressBackgroundTint="@color/v2_line" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" app:cardBackgroundColor="@color/v2_mustard_container" app:cardCornerRadius="20.0dip" app:cardElevation="0.0dip" app:strokeColor="@color/v2_line" app:strokeWidth="1.0dip">
+            <LinearLayout android:orientation="vertical" android:padding="14.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="horizontal" android:gravity="center_vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <View android:background="@color/v2_mustard" android:layout_width="4.0dip" android:layout_height="18.0dip" />
+                    <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/v2_ink" android:layout_marginStart="8.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="背景" />
+                </LinearLayout>
+                <TextView android:textStyle="bold" android:textColor="@color/v2_ink" android:layout_marginTop="8.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/bg_color" />
+                <LinearLayout android:orientation="horizontal" android:id="@id/colorRow" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dip" />
+                <TextView android:textStyle="bold" android:textColor="@color/v2_ink" android:layout_marginTop="12.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/hex_color" />
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip">
+                    <EditText android:textSize="14.0sp" android:textColor="@color/v2_ink" android:textColorHint="@color/v2_muted" android:id="@id/hexInput" android:background="@drawable/v2_input_bg" android:padding="10.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:hint="@string/hex_hint" android:maxLines="1" android:layout_weight="1.0" android:inputType="text" />
+                    <Button android:id="@id/hexApply" style="@style/Widget.Material3.Button.TonalButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="6.0dip" android:text="@string/apply" />
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" app:cardBackgroundColor="@color/v2_coral_container" app:cardCornerRadius="20.0dip" app:cardElevation="0.0dip" app:strokeColor="@color/v2_line" app:strokeWidth="1.0dip">
+            <LinearLayout android:orientation="vertical" android:padding="14.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="horizontal" android:gravity="center_vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <View android:background="@color/v2_coral" android:layout_width="4.0dip" android:layout_height="18.0dip" />
+                    <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/v2_ink" android:layout_marginStart="8.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="对话" />
+                </LinearLayout>
+                <com.google.android.material.switchmaterial.SwitchMaterial android:id="@id/quoteSwitch" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:textColor="@color/v2_ink" android:text="双引号对话自动上色" />
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dip">
+                    <EditText android:textSize="14.0sp" android:textColor="@color/v2_ink" android:textColorHint="@color/v2_muted" android:id="@id/quoteHex" android:background="@drawable/v2_input_bg" android:padding="10.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:hint="\#RRGGBB 对话颜色" android:maxLines="1" android:layout_weight="1.0" android:inputType="text" />
+                    <Button android:id="@id/quoteApply" style="@style/Widget.Material3.Button.TonalButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="6.0dip" android:text="@string/apply" />
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" app:cardBackgroundColor="@color/v2_lavender_container" app:cardCornerRadius="20.0dip" app:cardElevation="0.0dip" app:strokeColor="@color/v2_line" app:strokeWidth="1.0dip">
+            <LinearLayout android:orientation="vertical" android:padding="14.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="horizontal" android:gravity="center_vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <View android:background="@color/v2_lavender" android:layout_width="4.0dip" android:layout_height="18.0dip" />
+                    <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/v2_ink" android:layout_marginStart="8.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="随机取色" />
+                </LinearLayout>
+                <TextView android:textSize="11.0sp" android:textColor="@color/v2_ink2" android:layout_marginTop="6.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="点击色块复制十六进制码" />
+                <LinearLayout android:orientation="vertical" android:id="@id/paletteRow" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dip" />
+                <Button android:id="@id/shuffleColors" style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="换一批" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <LinearLayout android:id="@+id/moreSettingsContainer" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    </LinearLayout>
+</ScrollView>

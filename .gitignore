@@ -1,0 +1,14 @@
+# Local build / IDE outputs
+/build/
+source/build/
+source/apktool/build/
+*.class
+*.log
+local.properties
+.idea/
+.gradle/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini

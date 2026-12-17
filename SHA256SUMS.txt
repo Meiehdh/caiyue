@@ -1,0 +1,2 @@
+5f4fcf28a5b9539baf7e94d32c8219cfe0b0d87fbd308c5b656cd301d7cb113b  app/CaiYue-2.1.1.apk
+15073d7e9223ce1ab3788ac5ea487083f748676a93a3af3b44653d9b948f6c4d  source/CaiYue-2.1.1-patch-source.zip

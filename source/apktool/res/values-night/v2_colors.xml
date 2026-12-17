@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="v2_paper">#171411</color>
+    <color name="v2_card">#25201B</color>
+    <color name="v2_surface2">#1F1B17</color>
+    <color name="v2_ink">#F3EBDD</color>
+    <color name="v2_ink2">#C8BCAB</color>
+    <color name="v2_muted">#8D8172</color>
+    <color name="v2_line">#1FF3EBDD</color>
+    <color name="v2_coral">#FF8C76</color>
+    <color name="v2_coral_container">#3B2620</color>
+    <color name="v2_on_coral">#2C2620</color>
+    <color name="v2_mustard">#FFD073</color>
+    <color name="v2_mustard_container">#3A2F1D</color>
+    <color name="v2_teal">#6FD2C6</color>
+    <color name="v2_teal_container">#1D3532</color>
+    <color name="v2_lavender">#B8A4FF</color>
+    <color name="v2_lavender_container">#2C2643</color>
+    <color name="v2_sky">#8AB4FF</color>
+    <color name="v2_sky_container">#202C40</color>
+    <color name="v2_rose">#FF9BBE</color>
+    <color name="v2_rose_container">#3B2330</color>
+    <color name="v2_leaf">#9BCB7F</color>
+    <color name="v2_leaf_container">#26331F</color>
+    <color name="v2_on_teal">#171411</color>
+    <color name="v2_on_rose">#171411</color>
+    <color name="v2_shadow">#66000000</color>
+    <color name="v2_ripple">#4DFF8C76</color>
+    <color name="v2_nav">#25201B</color>
+</resources>

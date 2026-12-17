@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/readerRoot" android:background="@color/v2_paper" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/pageHost" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/scrollList" android:visibility="gone" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <androidx.appcompat.widget.Toolbar android:theme="@style/ThemeOverlay.AppCompat.DayNight.ActionBar" android:layout_gravity="top" android:id="@id/toolbar" android:background="@color/v2_paper" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="?actionBarSize" app:popupTheme="@style/ThemeOverlay.AppCompat.DayNight">
+        <LinearLayout android:id="@+id/topBookmark" android:layout_gravity="center" android:orientation="horizontal" android:gravity="center_vertical" android:background="?attr/selectableItemBackgroundBorderless" android:clickable="true" android:focusable="true" android:paddingStart="12.0dip" android:paddingEnd="12.0dip" android:minHeight="48.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <ImageView android:layout_width="22.0dip" android:layout_height="22.0dip" android:src="@drawable/v2_ic_bookmark" android:tint="@color/v2_ink" android:importantForAccessibility="no" />
+            <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="@color/v2_ink" android:layout_marginStart="6.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="书签" />
+        </LinearLayout>
+    </androidx.appcompat.widget.Toolbar>
+    <LinearLayout android:gravity="center_vertical" android:layout_gravity="bottom" android:orientation="vertical" android:id="@id/bottomBar" android:background="@drawable/v2_reader_bottom_bg" android:paddingTop="8.0dip" android:paddingBottom="8.0dip" android:paddingStart="10.0dip" android:paddingEnd="10.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <Button android:id="@id/prev" style="@style/Widget.Material3.Button.TextButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="0.0dip" android:text="上一章" />
+            <TextView android:textSize="12.0sp" android:textColor="@color/v2_ink2" android:ellipsize="end" android:gravity="center" android:id="@id/chapter" android:paddingStart="6.0dip" android:paddingEnd="6.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:maxLines="1" android:layout_weight="1.0" />
+            <Button android:id="@id/next" style="@style/Widget.Material3.Button.TextButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="0.0dip" android:text="下一章" />
+        </LinearLayout>
+        <View android:background="@color/v2_line" android:layout_marginTop="2.0dip" android:layout_marginBottom="2.0dip" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <Button android:id="@+id/menuToc" style="@style/Widget.Material3.Button.TextButton" android:textColor="@color/v2_ink" android:layout_width="0.0dip" android:layout_height="wrap_content" android:minWidth="0.0dip" android:layout_weight="1.0" android:text="目录" />
+            <Button android:id="@+id/menuNight" style="@style/Widget.Material3.Button.TextButton" android:textColor="@color/v2_ink" android:layout_width="0.0dip" android:layout_height="wrap_content" android:minWidth="0.0dip" android:layout_weight="1.0" android:text="夜间" />
+            <Button android:id="@+id/menuSettings" style="@style/Widget.Material3.Button.TextButton" android:textColor="@color/v2_ink" android:layout_width="0.0dip" android:layout_height="wrap_content" android:minWidth="0.0dip" android:layout_weight="1.0" android:text="设置" />
+        </LinearLayout>
+    </LinearLayout>
+    <TextView android:textSize="11.0sp" android:textColor="@color/v2_ink2" android:layout_gravity="end|bottom|center" android:id="@id/pageLabel" android:background="@drawable/v2_page_label_bg" android:paddingTop="4.0dip" android:paddingBottom="4.0dip" android:paddingStart="10.0dip" android:paddingEnd="10.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="12.0dip" android:layout_marginEnd="14.0dip" />
+</FrameLayout>
